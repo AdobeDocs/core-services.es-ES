@@ -1,6 +1,6 @@
 ---
 title: Administración de licencias de usuario y producto
-description: Administre licencias de usuarios y productos en las aplicaciones empresariales de Admin Console para CX.
+description: Administre licencias de usuario y de producto en Admin Console para aplicaciones de CX Enterprise.
 index: true
 feature: Admin Console
 topic: Administration
@@ -39,13 +39,13 @@ topic_v2:
 source-git-commit: 7afb612bf6f14b87a57b7236c226e3f6e9b15380
 workflow-type: tm+mt
 source-wordcount: '1073'
-ht-degree: 7%
+ht-degree: 8%
 ---
 # Administración de usuarios y productos
 
 Puede administrar usuarios y licencias de productos en Adobe [Admin Console](https://adminconsole.adobe.com/enterprise/). Para obtener ayuda general sobre la administración de identidades aplicable a todas las aplicaciones de Adobe, consulte la [Guía de administración de empresas y equipos](https://helpx.adobe.com/es/enterprise/admin-guide.html).
 
-Esta página proporciona información específicamente útil para los administradores de CX Enterprise, define funciones y proporciona enlaces a temas comunes de administración de usuarios y productos en la guía de Enterprise.
+Esta página proporciona información específicamente útil para los administradores de CX Enterprise, define funciones y proporciona vínculos a temas comunes de administración de usuarios y productos en la guía empresarial.
 
 ## Funciones administrativas en Admin Console
 
@@ -59,7 +59,7 @@ Admin Console proporciona tres funciones administrativas principales, cada una c
 
 ## Admin Console para CX Enterprise
 
-Para administrar licencias de identidad y productos para aplicaciones empresariales de CX, vaya a [Admin Console](https://adminconsole.adobe.com/enterprise/).
+Para administrar licencias de identidad y productos para aplicaciones de CX Enterprise, ve a [Admin Console](https://adminconsole.adobe.com/enterprise/).
 
 Estos son los recursos que puede necesitar al empezar a trabajar como administrador en Admin Console:
 
@@ -80,7 +80,7 @@ Estos son los recursos que puede necesitar al empezar a trabajar como administra
 | [Administrar varios usuarios](https://helpx.adobe.com/es/enterprise/using/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL Usuarios]** <br>Aprenda a administrar varios usuarios mediante la carga masiva de CSV a Admin Console. |
 | [Tipos de identidad](https://helpx.adobe.com/es/enterprise/using/identity.html) | Los tipos de identidad permiten a la organización diferentes niveles de control sobre las cuentas y los datos de los usuarios. La elección del modelo de identidad afecta a la forma en que su organización almacena y comparte recursos. Aunque la organización crea y administra los modelos de Federated ID y Enterprise ID, el individuo crea y administra los Adobe ID. |
 | [Herramienta de sincronización de usuarios](https://helpx.adobe.com/es/enterprise/using/user-sync.html) (UST) | La herramienta de sincronización de usuarios de Adobe es una aplicación de escritorio que se utiliza para automatizar la sincronización de datos de usuario entre el sistema de administración de identidades de una organización (como Active Directory) y Adobe Admin Console. La herramienta permite a los administradores optimizar el aprovisionamiento de usuarios, las actualizaciones y la desactivación en todos los productos de Adobe. |
-| [Ver detalles del usuario (Herramienta de administración)](admin-tool-experience-cloud.md) | Vea una lista ordenable y filtrable de todos los usuarios y directivas de CX Enterprise con detalles en [!UICONTROL Herramienta de administración]. |
+| [Ver detalles del usuario (Herramienta de administración)](admin-tool-experience-cloud.md) | Vea una lista ordenable y filtrable de todos los usuarios y las directivas de CX Enterprise con detalles en [!UICONTROL Herramienta de administración]. |
 
 ### Informes y registros
 
@@ -91,7 +91,7 @@ Estos son los recursos que puede necesitar al empezar a trabajar como administra
 
 ## Recursos específicos de la aplicación
 
-Estos vínculos le ayudan a encontrar información de administración para aplicaciones empresariales CX específicas.
+Estos vínculos le ayudan a encontrar información de administración para aplicaciones de CX Enterprise específicas.
 
 <!--
 | Application | Link to resource|
@@ -103,7 +103,7 @@ Estos vínculos le ayudan a encontrar información de administración para aplic
 | [!DNL Commerce] | [Configure the Commerce Admin Integration with Adobe ID](https://experienceleague.adobe.com/es/docs/commerce-admin/start/admin/ims/adobe-ims-config) |
 | [!DNL Dynamic Media Classic] | [Administration setup](https://experienceleague.adobe.com/es/docs/dynamic-media-classic/using/setup/administration-setup#user_administration) |
 | [!DNL Experience Manager as a Cloud Service] |  [Accessing the Admin Console](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console) |
-| [!DNL Experience Platform] <p>[!DNL Data Collection] | [Access control UI overview](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/ui/overview) <p>[Permission management for data collection in Experience Platform](https://experienceleague.adobe.com/es/docs/experience-platform/collection/permissions)|
+| [!DNL Experience Platform] <p>[!DNL Data Collection] | [Access control UI overview](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/ui/overview) <p>[Permission management for data collection in Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/collection/permissions)|
 | [!DNL GenStudio for Performance Marketing] | [Provision Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/es/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning) |
 | [!DNL Journey Optimizer] | [Manage users and roles](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/access-control/permissions) |
 | [!DNL Journey Optimizer B2B Edition] | [User management](https://experienceleague.adobe.com/es/docs/journey-optimizer-b2b/user/admin/user-management) |
@@ -112,7 +112,7 @@ Estos vínculos le ayudan a encontrar información de administración para aplic
 | [!DNL Marketo Measure] | [Adobe Admin Console Setup](https://experienceleague.adobe.com/es/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup) |
 | [!DNL Mix Modeler] | [Access controls](https://experienceleague.adobe.com/es/docs/mix-modeler/using/data-governance/access-controls) |
 | [!DNL Pass] | [Get started with Account IQ](https://experienceleague.adobe.com/en/docs/pass/aiq-help/get-started) |
-| [!DNL Target] | [Administrator first steps](https://experienceleague.adobe.com/es/docs/target/using/administer/start-target) <p> [User management](https://experienceleague.adobe.com/es/docs/target/using/administer/manage-users/user-management) |
+| [!DNL Target] | [Administrator first steps](https://experienceleague.adobe.com/es/docs/target/using/administer/start-target) <p> [User management](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/user-management) |
 | [!DNL Workfront] | [Manage users in the Adobe Admin Console](https://experienceleague.adobe.com/es/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console) |
 
 -->
@@ -126,10 +126,10 @@ Estos vínculos le ayudan a encontrar información de administración para aplic
 * [Commerce](https://experienceleague.adobe.com/es/docs/commerce-admin/start/admin/ims/adobe-ims-config)
 * [Dynamic Media Classic](https://experienceleague.adobe.com/es/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
 * [Experience Manager as a Cloud Service](https://experienceleague.adobe.com/es/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console)
-* [Experience Platform](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/ui/overview) y [recopilación de datos](https://experienceleague.adobe.com/es/docs/experience-platform/collection/permissions)
+* [Experience Platform](https://experienceleague.adobe.com/es/docs/experience-platform/access-control/ui/overview) y [recopilación de datos](https://experienceleague.adobe.com/en/docs/experience-platform/collection/permissions)
 * [GenStudio for Performance Marketing](https://experienceleague.adobe.com/es/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
 * [Journey Optimizer](https://experienceleague.adobe.com/es/docs/journey-optimizer/using/access-control/permissions)
-* [Journey Optimizer B2B edition](https://experienceleague.adobe.com/es/docs/journey-optimizer-b2b/user/admin/user-management)
+* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/es/docs/journey-optimizer-b2b/user/admin/user-management)
 * [Journey Orchestration](https://experienceleague.adobe.com/es/docs/journeys/using/starting-with-journeys/access-management)
 * [Marketo Engage](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/subscription-and-user-migration/understanding-marketo-subscription-and-user-migration-to-the-adobe-admin-console)
 * [Marketo Measure](https://experienceleague.adobe.com/es/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
